@@ -1,16 +1,17 @@
-## Hi there 👋
+### Soy Adrien Johan Eiriz Hurtado 
 
-<!--
-**johanyi7/johanyi7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de **2º de Desarrollo de Aplicaciones Multiplataforma (DAM)** en A Coruña.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+####  Tecnologías y herramientas
+* **Lenguajes:** Java, TypeScript, JavaScript, SQL, HTML5, CSS3
+* **Frameworks y librerías:** JavaFX, React Native, Hibernate
+* **Bases de datos:** PostgreSQL, MySQL
+* **Entornos y control de versiones:** Git, GitHub, IntelliJ IDEA, VS Code, Odoo 19
+
+---
+
+####  Sobre mí
+*  Actualmente cursando 2º DAM.
+*  Desarrollando proyectos multiplataforma, aplicaciones de escritorio y webs estáticas.
